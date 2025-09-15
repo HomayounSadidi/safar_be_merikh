@@ -1,0 +1,157 @@
+/* --- تعریف فونت سفارشی (کد جدید این جلسه) --- */
+@font-face {
+  font-family: 'Vazirmatn'; /* یک نام دلخواه برای فونتمان */
+  src: url('../fonts/Vazirmatn-VariableFont_wght.ttf') format('truetype');
+}
+
+/* ... بقیه کدهای CSS شما بدون تغییر باقی می‌مانند ... */
+
+body {
+    font-family: 'Vazirmatn', sans-serif; 
+    background-color: #b7b5b5;
+    color: #2a2828;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+}
+main {
+  margin: 30px auto;
+  max-width: 900px;
+  padding: 0 20px;
+}
+.site-header-footer {
+    background-color: rgb(21, 21, 22);
+    color: aliceblue;
+    padding: 25px 10px;
+    text-align: center;
+}
+.features-section {
+    background-color: rgb(255, 255, 255);
+    color: brown;
+    padding: 20px;
+    border: 3px dotted #ff0707;
+    border-radius: 20px;
+}
+.image-section {
+    text-align: center;
+}
+img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 20px;
+}
+h2, h3 {
+  color: blue;
+  text-align: center;
+}
+hr {
+  margin: 20px 0;
+  border: 1px solid #eee;
+}
+a {
+  color: #007bff;
+}
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+nav a {
+  color: aliceblue;
+  text-decoration: none;
+  font-size: 18px;
+}
+nav a:hover {
+  color: #e67e22;
+}
+button {
+    background-color: #58a6ff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+    margin-top: 10px;
+}
+
+/* --- استایل‌های حالت شب (کد جدید این جلسه) --- */
+body.dark-mode {
+  background-color: #2a2828;
+  color: #f0f0f0;
+}
+
+body.dark-mode .site-header-footer {
+  background-color: rgb(18, 18, 19);
+}
+
+body.dark-mode .features-section {
+  background-color: #3f3c3c;
+  color: #f0f0f0;
+  border-color: #555;
+}
+
+body.dark-mode h2, body.dark-mode h3 {
+  color: #e67e22;
+}
+
+body.dark-mode a {
+  color: #58a6ff;
+}
+
+/* --- استایل‌های صفحه گالری (کد جدید این جلسه) --- */
+.gallery-grid {
+  display: grid;
+  
+  /* تعریف ستون‌ها: ۳ ستون با عرض برابر */
+  /* fr یک واحد انعطاف‌پذیر به معنی "کسری از فضای موجود" است */
+  grid-template-columns: 1fr 1fr 1fr;
+  
+  /* فاصله بین خانه‌های گرید */
+  gap: 15px;
+}
+
+/* استایل خود عکس‌های داخل گرید */
+.gallery-grid img {
+  width: 100%; /* عرض عکس به اندازه خانه گرید باشد */
+  height: 100%; /* ارتفاع عکس به اندازه خانه گرید باشد */
+  object-fit: cover; /* مهم: عکس را دفرمه نمی‌کند و خانه را پر می‌کند */
+  border-radius: 8px; /* کمی گرد کردن گوشه‌ها */
+}
+.contact-form {
+  background-color: #eee;
+  padding: 10px;
+  margin: 15px;
+  border: 2px solid #e67e22;
+  border-radius: 15px;
+}
+.contact-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 95%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+  background-color: #edecec;
+  border: 2px solid #e67e22;
+  outline: none;
+}
+.contact-form button {
+  background-color: cadetblue;
+  width: 100%;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 5px;
+}
+.error-text {
+  color: red;
+}
